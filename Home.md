@@ -1,0 +1,3 @@
+Welcome to the orecore-sketch wiki! 
+
+     Hey World, I am beginning this side project as an integration to SLACK, to assist with App Dev. But as I type I am envisioning a much more detailed project that will involve me, logging my learning process. I'll look back at it as a reference and perhaps someone else may find some value also. Computer programs and all other data, is stored on Files and placed in Folders. All of these Folders are organized in some fashion, called a filing system.  There are many different ways to organize and access all of these folders, my goal here is to learn as much as I can and educate others about filing systems, via one of the best (Github). Hope everyone enjoys, let's go.
